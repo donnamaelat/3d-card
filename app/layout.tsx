@@ -1,12 +1,9 @@
 import './globals.css'
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-
-const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'FTRZ',
-  description: 'latihan 3D card',
+  title: '3D Card',
+  description: '3D Card',
 }
 
 export default function RootLayout({
@@ -16,9 +13,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body>
         {children}
-        </body>
+      </body>
     </html>
   )
 }
+
